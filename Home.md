@@ -42,13 +42,24 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/vkMl1AA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/BaDjWAY.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p> PSNR = 14.5157 dB<br> MSE = 2298.8378<br> SNR = 5.5188</p></td>
-<td><p>Result of mean filter with radio 1.5 in adjacency circular.</p>
-<p> PSNR = 23.1527 dB<br> MSE = 314.6391<br> SNR = 14.1558</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of mean filter with radio 1.5 in adjacency circular and 100 threshold</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/QAQEA8m.jpg" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of mean filter with radio 1.5 in adjacency circular and 300 threshold</p></td>
 </tr>
 </table>
 
@@ -56,13 +67,24 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/Wyo3rkU.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/Z3GBaGO.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.<p><p> PSNR = 14.5157 dB<br> MSE = 2298.8378<br> SNR = 5.5188</p></td>
-<td><p>Result of mean filter with radio 3 in adjacency circular.</p>
-<p> PSNR = 25.3181 dB<br> MSE = 191.1059<br> SNR = 16.3212</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of mean filter with radio 3 in adjacency circular and 100 threshold</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/VdzV7hW.jpg" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of mean filter with radio 3 in adjacency circular and 300 threshold</p></td>
 </tr>
 </table>
 
@@ -70,16 +92,28 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/pJhvQjT.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/qh1tNTO.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p><p> PSNR = 14.5157 dB<br> MSE = 2298.8378<br> SNR = 5.5188</p></td>
-<td><p>Result of mean filter with radio 6 in adjacency circular. </p>
-<p>PSNR = 24.5626 dB<br> MSE = 227.4137<br> SNR = 15.5657</td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of mean filter with radio 6 in adjacency circular and 100 threshold</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/QUvIHXI.jpg" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of mean filter with radio 6 in adjacency circular and 300 threshold</p></td>
 </tr>
 </table>
 
+<br>
 
 ### Median Filter
 
@@ -162,7 +196,7 @@ Results:
 ***
 
 
-### Maximun Filter
+### Maximum Filter
 
 Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
