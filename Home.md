@@ -42,7 +42,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/BaDjWAY.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/W68L1AL.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -54,7 +54,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/QAQEA8m.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/uvb6t2M.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -67,7 +67,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/Z3GBaGO.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/KesiSKu.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -79,7 +79,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/VdzV7hW.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/EHFxlws.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -92,7 +92,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/qh1tNTO.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/MZpdNR4.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -104,7 +104,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/QUvIHXI.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/2iMTvCg.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -233,9 +233,9 @@ Results:
 
 ### Maximum Filter
 
-Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 ```java
 import mmlib4j.gui.WindowImages;
