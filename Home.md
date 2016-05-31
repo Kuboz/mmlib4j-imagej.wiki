@@ -47,7 +47,7 @@ Results:
 <tr>
 <td><p align=center>The reference image</p></td>
 <td><p>The image that has been corrupted.</p></td>
-<td><p>Result of mean filter with radio 1.5 in adjacency circular and 100 threshold</p></td>
+<td><p>Result of mean filter with radio 1.5 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
 <table class="image">
@@ -59,7 +59,7 @@ Results:
 <tr>
 <td><p align=center>The reference image</p></td>
 <td><p>The image that has been corrupted.</p></td>
-<td><p>Result of mean filter with radio 1.5 in adjacency circular and 300 threshold</p></td>
+<td><p>Result of mean filter with radio 1.5 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
 
@@ -72,7 +72,7 @@ Results:
 <tr>
 <td><p align=center>The reference image</p></td>
 <td><p>The image that has been corrupted.</p></td>
-<td><p>Result of mean filter with radio 3 in adjacency circular and 100 threshold</p></td>
+<td><p>Result of mean filter with radio 3 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
 <table class="image">
@@ -84,7 +84,7 @@ Results:
 <tr>
 <td><p align=center>The reference image</p></td>
 <td><p>The image that has been corrupted.</p></td>
-<td><p>Result of mean filter with radio 3 in adjacency circular and 300 threshold</p></td>
+<td><p>Result of mean filter with radio 3 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
 
@@ -97,7 +97,7 @@ Results:
 <tr>
 <td><p align=center>The reference image</p></td>
 <td><p>The image that has been corrupted.</p></td>
-<td><p>Result of mean filter with radio 6 in adjacency circular and 100 threshold</p></td>
+<td><p>Result of mean filter with radio 6 in adjacency circular and 100 threshold 100</p></td>
 </tr>
 </table>
 <table class="image">
@@ -109,7 +109,7 @@ Results:
 <tr>
 <td><p align=center>The reference image</p></td>
 <td><p>The image that has been corrupted.</p></td>
-<td><p>Result of mean filter with radio 6 in adjacency circular and 300 threshold</p></td>
+<td><p>Result of mean filter with radio 6 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
 
@@ -119,7 +119,7 @@ Results:
 
 The median filter is normally used to reduce noise in an image, somewhat like the mean filter. However, it often does a better job than the mean filter of preserving useful detail in the image.
 
-This filter is represented by `public static GrayScaleImage median(GrayScaleImage img, AdjacencyRelation adj);` method.
+This filter is represented by `public static GrayScaleImage amoebaMedian(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold);` method.
 
 For example: Using the median filter in noisy image.
 
@@ -156,12 +156,24 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/NdM4iI8.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/630M60r.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p> PSNR = 14.5157 dB<br> MSE = 2298.8378<br> SNR = 5.5188</p></td>
-<td><p>Result of median filter with radio 1.5 in adjacency circular.</p><p> PSNR = 23.4527 dB<br> MSE = 293.6387<br> SNR = 14.4558</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of median filter with radio 1.5 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/2tPYLFj.jpg" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of median filter with radio 1.5 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
 
@@ -169,13 +181,24 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/ukAO0YD.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/2SM7GR5.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.<p><p> PSNR = 14.5157 dB<br> MSE = 2298.8378<br> SNR = 5.5188</p></td>
-<td><p>Result of median filter with radio 3 in adjacency circular.</p>
-<p> PSNR = 26.2625 dB<br> MSE = 153.7566<br> SNR = 17.2656</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of median filter with radio 3 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/7PgC7ca.jpg" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of median filter with radio 3 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
 
@@ -183,15 +206,27 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/IYKKLk6.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/Vl3aISy.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p><p> PSNR = 14.5157 dB<br> MSE = 2298.8378<br> SNR = 5.5188</p></td>
-<td><p>Result of median filter with radio 6 in adjacency circular. </p>
-<p>PSNR = 25.8912 dB<br> MSE = 167.4794<br> SNR = 16.8943</td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of median filter with radio 6 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/OzbheCM.jpg" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of median filter with radio 6 in adjacency circular and threshold 300</p></td>
+</tr>
+</table>
+
 
 ***
 
