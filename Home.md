@@ -133,8 +133,8 @@ import mmlib4j.utils.ImageBuilder;
 
 
 public class AmoebaFilters {	
-                    public static GrayScaleImage amoebaMedian(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold){
-			GrayScaleImage imgMedianAmoeba = ImageFactory.createGrayScaleImage(img.getDepth(), img.getWidth(), img.getHeight());
+     public static GrayScaleImage amoebaMedian(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold){
+      GrayScaleImage imgMedianAmoeba = ImageFactory.createGrayScaleImage(img.getDepth(), img.getWidth(), img.getHeight());
 			List<Integer> arrayPixels;
 			for(int pixelP=0; pixelP < img.getSize(); pixelP++){
 				arrayPixels = new ArrayList();
