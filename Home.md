@@ -1,4 +1,4 @@
-# Morphological Amoebas Filters
+# Amoebas Filters
 
 <p align="justify">The Morphological Amoeba is an image filter class in which the structural elements are adapted to the images with maximum flexibility structures. The morphological filters, whose grains are adapted to the image content in order to maintain homogeneity within each structural element where the amoeba does not cross the boundary and preserve even the small channels.</p>
 
@@ -457,7 +457,7 @@ Results:
 
 ### High-Pass Filter
 
-Operators capture edges and noise with equal emphasis, leads to suppression of noise along with blurring of edges.
+The highpass filter removes large particles according to their widths as specified by a parameter called filter size. For a given filter size N, the highpass filter eliminates particles with widths greater than or equal to N pixels. Operators capture edges and noise with equal emphasis, leads to suppression of noise along with blurring of edges.
 
 This filter is represented by `public static GrayScaleImage amoebaHighPass(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold, Double timeInterval, Double timeConstant);` method.
 
@@ -568,7 +568,7 @@ Results:
 
 ### Low-Pass Filter
 
-The low-pass morphologic filter using geodesic distance between the candidate pixel and its neighboring ones.
+The lowpass filter removes small particles according to their widths as specified by a parameter called filter size.
 
 This filter is represented by `public static GrayScaleImage amoebaLowPass(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold, Double timeInterval, Double timeConstant);` method.
 
