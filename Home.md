@@ -45,8 +45,8 @@ Results:
 <td width=275px align=center><img src="http://i.imgur.com/W68L1AL.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
-<td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">The reference image</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of mean filter with radio 1.5 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -57,8 +57,8 @@ Results:
 <td width=275px align=center><img src="http://i.imgur.com/uvb6t2M.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
-<td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align=center>The reference image.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of mean filter with radio 1.5 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -71,7 +71,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of mean filter with radio 3 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -83,7 +83,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of mean filter with radio 3 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -96,7 +96,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of mean filter with radio 6 in adjacency circular and 100 threshold 100</p></td>
 </tr>
 </table>
@@ -108,7 +108,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of mean filter with radio 6 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -161,7 +161,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of median filter with radio 1.5 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -173,7 +173,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of median filter with radio 1.5 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -186,7 +186,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of median filter with radio 3 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -198,7 +198,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of median filter with radio 3 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -211,7 +211,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of median filter with radio 6 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -223,7 +223,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of median filter with radio 6 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -274,7 +274,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of maximum filter with radio 1.5 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -286,7 +286,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of maximum filter with radio 1.5 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -299,7 +299,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of maximum filter with radio 3 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -311,7 +311,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of maximum filter with radio 3 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -324,7 +324,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of maximum filter with radio 6 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -336,7 +336,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of maximum filter with radio 6 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -386,7 +386,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of minimum filter with radio 1.5 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -398,7 +398,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of minimum filter with radio 1.5 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -411,7 +411,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of minimum filter with radio 3 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -423,7 +423,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of minimum filter with radio 3 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -436,7 +436,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of minimum filter with radio 6 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -448,7 +448,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of minimum filter with radio 6 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -497,7 +497,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of highpass filter with radio 1.5 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -509,7 +509,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of highpass filter with radio 1.5 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -522,7 +522,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of highpass filter with radio 3 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -534,7 +534,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of highpass filter with radio 3 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -547,7 +547,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of highpass filter with radio 6 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -559,7 +559,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of highpass filter with radio 6 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -608,7 +608,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of lowpass filter with radio 1.5 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -620,7 +620,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of lowpass filter with radio 1.5 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -633,7 +633,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of lowpass filter with radio 3 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -645,7 +645,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of lowpass filter with radio 3 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
@@ -658,7 +658,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of lowpass filter with radio 6 in adjacency circular and threshold 100</p></td>
 </tr>
 </table>
@@ -670,7 +670,7 @@ Results:
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p></td>
+<td><p align="center">Noisy picture</p></td>
 <td><p>Result of lowpass filter with radio 6 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
