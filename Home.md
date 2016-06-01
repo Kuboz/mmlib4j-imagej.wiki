@@ -385,7 +385,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/E5vF0xF.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -397,7 +397,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/IaNNLK6.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -410,7 +410,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/6biHi2S.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -422,7 +422,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/3lL8wFd.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -435,7 +435,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/vRdQej3.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -447,7 +447,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/OVVsXRD.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
