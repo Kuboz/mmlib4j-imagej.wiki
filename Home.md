@@ -235,6 +235,11 @@ Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
+This filter is represented by `public static GrayScaleImage amoebaMaximun(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold);` method.
+
+For example: Using the maximum filter in a noisy image.
+
+
 ```java
 import mmlib4j.gui.WindowImages;
 import mmlib4j.images.GrayScaleImage;
@@ -344,6 +349,10 @@ Results:
 Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+This filter is represented by `public static GrayScaleImage amoebaMinimum(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold);` method.
+
+For example: Using the minimum filter in a noisy image.
 
 ```java
 import mmlib4j.gui.WindowImages;
@@ -455,6 +464,10 @@ Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
+This filter is represented by `public static GrayScaleImage amoebaHighPass(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold, Double timeInterval, Double timeConstant);` method.
+
+For example: Using the highpass filter in a noisy image.
+
 ```java
 import mmlib4j.gui.WindowImages;
 import mmlib4j.images.GrayScaleImage;
@@ -563,6 +576,10 @@ Results:
 Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+This filter is represented by `public static GrayScaleImage amoebaLowPass(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold, Double timeInterval, Double timeConstant);` method.
+
+For example: Using the lowpass filter in a noisy image.
 
 ```java
 import mmlib4j.gui.WindowImages;
