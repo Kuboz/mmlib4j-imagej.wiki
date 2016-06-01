@@ -1,8 +1,6 @@
 # Morphological Amoebas Filters
 
-Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
-
-Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+The Morphological Amoeba is an image filter class in which the structural elements are adapted to the images with maximum flexibility structures. The morphological filters, whose grains are adapted to the image content in order to maintain homogeneity within each structural element where the amoeba does not cross the boundary and preserve even the small channels.
 
 ### Mean Filter
 
@@ -230,6 +228,7 @@ Results:
 
 ***
 
+<br>
 
 ### Maximum Filter
 
@@ -268,12 +267,24 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/quPKlFT.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p> PSNR = 14.5157 dB<br> MSE = 2298.8378<br> SNR = 5.5188</p></td>
-<td><p>Result of erosion filter with radio 1.5 in adjacency circular.</p><p> PSNR = 9.7943 dB<br> MSE = 6817.9481<br> SNR = 0.7974</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of maximum filter with radio 1.5 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of maximum filter with radio 1.5 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
 
@@ -281,13 +292,24 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/wi6LvBQ.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.<p><p> PSNR = 14.5157 dB<br> MSE = 2298.8378<br> SNR = 5.5188</p></td>
-<td><p>Result of erosion filter with radio 3 in adjacency circular.</p>
-<p> PSNR = 8.9969 dB<br> MSE = 8192<br> SNR = 0</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of maximum filter with radio 3 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of maximum filter with radio 3 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
 
@@ -295,16 +317,28 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="http://i.imgur.com/QmbMNUz.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
-<td><p>The image that has been corrupted.</p><p> PSNR = 14.5157 dB<br> MSE = 2298.8378<br> SNR = 5.5188</p></td>
-<td><p>Result of erosion filter with radio 6 in adjacency circular. </p>
-<p>PSNR = 8.9969 dB<br> MSE = 8192<br> SNR = 0</td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of maximum filter with radio 6 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of maximum filter with radio 6 in adjacency circular and threshold 300</p></td>
 </tr>
 </table>
 
+<br>
 
 ### Dilation
 
