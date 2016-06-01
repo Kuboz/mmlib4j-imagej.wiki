@@ -267,7 +267,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/sjOYp6v.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -279,7 +279,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/YNH1WJo.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -292,7 +292,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/YNH1WJo.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -304,7 +304,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/Yik4Apt.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -317,7 +317,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/04D8YPC.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -329,7 +329,7 @@ Results:
 <tr>
 <td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
 <td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
-<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/HP6LZBZ.jpg" alt="The image" width="275px"/></td>
 </tr>
 <tr>
 <td><p align=center>The reference image</p></td>
@@ -340,7 +340,7 @@ Results:
 
 <br>
 
-### Dilation
+<!-- ### Dilation
 
 It's a fundamental mathematical morphological operator, this operator is the opositive of erosion, instread of removing pixels from features, a complementary operation and can be used to add pixels.
 
@@ -1040,5 +1040,5 @@ public class noiseFiltering {
 
 
 ```
-
+-->
 
