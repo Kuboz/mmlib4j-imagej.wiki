@@ -2,6 +2,8 @@
 
 The Morphological Amoeba is an image filter class in which the structural elements are adapted to the images with maximum flexibility structures. The morphological filters, whose grains are adapted to the image content in order to maintain homogeneity within each structural element where the amoeba does not cross the boundary and preserve even the small channels.
 
+***
+
 ### Mean Filter
 
 Mean filtering is a simple, intuitive and easy way to implement method of smoothing images, i.e. reducing the amount of intensity variation between one pixel and the next one. It is often used to reduce noise in images.
@@ -111,7 +113,7 @@ Results:
 </tr>
 </table>
 
-<br>
+***
 
 ### Median Filter
 
@@ -225,10 +227,7 @@ Results:
 </tr>
 </table>
 
-
 ***
-
-<br>
 
 ### Maximum Filter
 
@@ -338,7 +337,335 @@ Results:
 </tr>
 </table>
 
-<br>
+***
+
+### Minimum Filter
+
+Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+```java
+import mmlib4j.gui.WindowImages;
+import mmlib4j.images.GrayScaleImage;
+import mmlib4j.images.Image2D;
+import mmlib4j.images.impl.ImageFactory;
+import mmlib4j.utils.AdjacencyRelationByAmoebas;
+import mmlib4j.utils.ImageBuilder;
+
+public class AmoebaFilters {		
+		public static GrayScaleImage amoebaMinimum(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold){
+			GrayScaleImage imgMinimunAmoeba = ImageFactory.createGrayScaleImage(img.getDepth(), img.getWidth(), img.getHeight());
+			List<Integer> arrayPixels;
+			for(int pixelP=0;pixelP<img.getSize();pixelP++){
+				arrayPixels = new ArrayList();
+				for(int pixelQ: adj.getAdjacencyPixels(img, threshold, pixelP)){
+					arrayPixels.add(img.getPixel(pixelQ));
+				}
+				Collections.sort(arrayPixels);
+				imgMinimunAmoeba.setPixel(pixelP, arrayPixels.get(0));
+			}
+			return imgMinimunAmoeba;
+		}
+}
+```
+
+Results:
+
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of minimum filter with radio 1.5 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of minimum filter with radio 1.5 in adjacency circular and threshold 300</p></td>
+</tr>
+</table>
+
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of minimum filter with radio 3 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of minimum filter with radio 3 in adjacency circular and threshold 300</p></td>
+</tr>
+</table>
+
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of minimum filter with radio 6 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of minimum filter with radio 6 in adjacency circular and threshold 300</p></td>
+</tr>
+</table>
+
+***
+
+### HighPass Filter
+
+Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+```java
+import mmlib4j.gui.WindowImages;
+import mmlib4j.images.GrayScaleImage;
+import mmlib4j.images.Image2D;
+import mmlib4j.images.impl.ImageFactory;
+import mmlib4j.utils.AdjacencyRelationByAmoebas;
+import mmlib4j.utils.ImageBuilder;
+
+public class AmoebaFilters {		
+		public static GrayScaleImage amoebaHighPass(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold, 
+				Double timeInterval, Double timeConstant){
+					GrayScaleImage imgIntermediary = ImageFactory.createGrayScaleImage(img.getDepth(), img.getWidth(), img.getHeight());
+					GrayScaleImage imgHighPassAmoeba = ImageFactory.createGrayScaleImage(img.getDepth(), img.getWidth(), img.getHeight());
+					Double pixelHigh = timeConstant/(timeConstant+timeInterval);
+					for(int pixelP=0; pixelP < img.getSize(); pixelP++){ 
+						for(int pixelQ: adj.getAdjacencyPixels(img, threshold, pixelP)){
+							imgHighPassAmoeba.setPixel(pixelP,pixelHigh.intValue()*imgIntermediary.getPixel(pixelQ-1)+pixelHigh.intValue()*(img.getPixel(pixelQ)-img.getPixel(pixelQ-1)));
+						}
+					}
+					return imgHighPassAmoeba;
+		}
+}
+```
+
+Results:
+
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of highpass filter with radio 1.5 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of highpass filter with radio 1.5 in adjacency circular and threshold 300</p></td>
+</tr>
+</table>
+
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of highpass filter with radio 3 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of highpass filter with radio 3 in adjacency circular and threshold 300</p></td>
+</tr>
+</table>
+
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of highpass filter with radio 6 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of highpass filter with radio 6 in adjacency circular and threshold 300</p></td>
+</tr>
+</table>
+
+***
+
+### LowPass Filter
+
+Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+```java
+import mmlib4j.gui.WindowImages;
+import mmlib4j.images.GrayScaleImage;
+import mmlib4j.images.Image2D;
+import mmlib4j.images.impl.ImageFactory;
+import mmlib4j.utils.AdjacencyRelationByAmoebas;
+import mmlib4j.utils.ImageBuilder;
+
+public class AmoebaFilters {		
+		public static GrayScaleImage amoebaLowPass(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold, 
+				Double timeInterval, Double timeConstant){
+			GrayScaleImage imgIntermediary = ImageFactory.createGrayScaleImage(img.getDepth(), img.getWidth(), img.getHeight());
+			GrayScaleImage imgLowPassAmoeba = ImageFactory.createGrayScaleImage(img.getDepth(), img.getWidth(), img.getHeight());
+			Double pixelLow = timeInterval/(timeConstant+timeInterval);
+			for(int pixelP=0; pixelP < img.getSize(); pixelP++){ 
+				for(int pixelQ: adj.getAdjacencyPixels(img, threshold, pixelP)){
+					imgLowPassAmoeba.setPixel(pixelP,pixelLow.intValue()*img.getPixel(pixelQ-1)+(1-pixelLow.intValue())*imgIntermediary.getPixel(pixelQ-1));
+				}
+			}
+			return imgLowPassAmoeba;
+		}
+}
+```
+
+Results:
+
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of lowpass filter with radio 1.5 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of lowpass filter with radio 1.5 in adjacency circular and threshold 300</p></td>
+</tr>
+</table>
+
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of lowpass filter with radio 3 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of lowpass filter with radio 3 in adjacency circular and threshold 300</p></td>
+</tr>
+</table>
+
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of lowpass filter with radio 6 in adjacency circular and threshold 100</p></td>
+</tr>
+</table>
+<table class="image">
+<tr>
+<td width=275px align=center><img src="http://i.imgur.com/Mq2fdTz.png" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="http://i.imgur.com/JeoXWhA.jpg" alt="The image" width="275px"/></td>
+<td width=275px align=center><img src="" alt="The image" width="275px"/></td>
+</tr>
+<tr>
+<td><p align=center>The reference image</p></td>
+<td><p>The image that has been corrupted.</p></td>
+<td><p>Result of lowpass filter with radio 6 in adjacency circular and threshold 300</p></td>
+</tr>
+</table>
+
+
 
 <!-- ### Dilation
 
