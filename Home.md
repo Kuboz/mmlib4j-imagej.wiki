@@ -6,7 +6,7 @@ The Morphological Amoeba is an image filter class in which the structural elemen
 
 ### Mean Filter
 
-Mean filtering is a simple, intuitive and easy way to implement method of smoothing images, i.e. reducing the amount of intensity variation between one pixel and the next one. It is often used to reduce noise in images.
+This filter is used to reduce the image resolution. It softens the image, often used in image analysis. The filter average gives a picture more "aesthetically pleasing".
 
 This filter is represented by `public static GrayScaleImage amoebaMean(GrayScaleImage img,AdjacencyRelationByAmoebas adj, int threshold);` method.
 
@@ -117,7 +117,8 @@ Results:
 
 ### Median Filter
 
-The median filter is normally used to reduce noise in an image, somewhat like the mean filter. However, it often does a better job than the mean filter of preserving useful detail in the image.
+The median filter is normally used to reduce noise in an image, somewhat like the mean filter.
+For the filters using amoebas, the median ﬁlter preserves well the contour and useful detail in the image.
 
 This filter is represented by `public static GrayScaleImage amoebaMedian(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold);` method.
 
@@ -231,9 +232,7 @@ Results:
 
 ### Maximum Filter
 
-Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
-
-Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+The maximum filter has the function of increasing the bright regions and dark regions diminish.<br>Also used to take the edges of images.
 
 This filter is represented by `public static GrayScaleImage amoebaMaximun(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold);` method.
 
@@ -346,9 +345,7 @@ Results:
 
 ### Minimum Filter
 
-Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
-
-Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+The Minimum filter has the function of enhancing the dark regions and light regions decrease.<br>Also used to take the edges of image.
 
 This filter is represented by `public static GrayScaleImage amoebaMinimum(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold);` method.
 
