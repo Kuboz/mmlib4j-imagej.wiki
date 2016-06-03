@@ -36,6 +36,7 @@ public class AmoebaFilters {
 		}
 }
 ```
+
 Results:
 
 <table class="image">
