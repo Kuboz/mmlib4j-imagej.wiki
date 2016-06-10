@@ -465,27 +465,36 @@ This filter is represented by `public static GrayScaleImage amoebaHighPass(GrayS
 For example: Using the highpass filter in a image.
 
 ```java
-import mmlib4j.gui.WindowImages;
-import mmlib4j.images.GrayScaleImage;
-import mmlib4j.images.Image2D;
-import mmlib4j.images.impl.ImageFactory;
-import mmlib4j.utils.AdjacencyRelationByAmoebas;
-import mmlib4j.utils.ImageBuilder;
-
-public class AmoebaFilters {		
-		public static GrayScaleImage amoebaHighPass(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold, 
-				Double timeInterval, Double timeConstant){
-					GrayScaleImage imgIntermediary = ImageFactory.createGrayScaleImage(img.getDepth(), img.getWidth(), img.getHeight());
-					GrayScaleImage imgHighPassAmoeba = ImageFactory.createGrayScaleImage(img.getDepth(), img.getWidth(), img.getHeight());
-					Double pixelHigh = timeConstant/(timeConstant+timeInterval);
-					for(int pixelP=0; pixelP < img.getSize(); pixelP++){ 
-						for(int pixelQ: adj.getAdjacencyPixels(img, threshold, pixelP)){
-							imgHighPassAmoeba.setPixel(pixelP,pixelHigh.intValue()*imgIntermediary.getPixel(pixelQ-1)+pixelHigh.intValue()*(img.getPixel(pixelQ)-img.getPixel(pixelQ-1)));
-						}
+public static GrayScaleImage amoebaHighPass(GrayScaleImage img, AdjacencyRelationByAmoebas adj, 
+				int threshold){
+			GrayScaleImage imgHighPassAmoeba = ImageFactory.createGrayScaleImage(img.getDepth(), img.getWidth(), img.getHeight());
+			int tam, t=0;
+			int middle = img.getSize()%2==0 ? img.getSize()/2 : (img.getSize()-1)/2;
+			Iterator<Integer> it = adj.getAdjacencyPixels(img, threshold, middle).iterator();
+			tam=0;
+			while(it.hasNext()){
+				it.next();
+				tam++;
+			}
+			List<Integer> arrayPixels;
+			for(int p=0;p<img.getSize();p++){
+				arrayPixels = new ArrayList();
+				for(int q: adj.getAdjacencyPixels(img, threshold, p)){
+					if(t==p){
+						arrayPixels.add(img.getPixel(q)*tam);
+						t++;
 					}
-					return imgHighPassAmoeba;
+					else
+						arrayPixels.add(img.getPixel(q)*-1);
+				}
+				int sum=0;
+				for(Integer i:arrayPixels){
+					sum+=i;
+				}
+				imgHighPassAmoeba.setPixel(p, sum);
+			}
+			return imgHighPassAmoeba;
 		}
-}
 ```
 
 Results:
@@ -579,27 +588,31 @@ This filter is represented by `public static GrayScaleImage amoebaLowPass(GraySc
 For example: Using the lowpass filter in a noisy image.
 
 ```java
-import mmlib4j.gui.WindowImages;
-import mmlib4j.images.GrayScaleImage;
-import mmlib4j.images.Image2D;
-import mmlib4j.images.impl.ImageFactory;
-import mmlib4j.utils.AdjacencyRelationByAmoebas;
-import mmlib4j.utils.ImageBuilder;
-
-public class AmoebaFilters {		
-		public static GrayScaleImage amoebaLowPass(GrayScaleImage img, AdjacencyRelationByAmoebas adj, int threshold, 
-				Double timeInterval, Double timeConstant){
-			GrayScaleImage imgIntermediary = ImageFactory.createGrayScaleImage(img.getDepth(), img.getWidth(), img.getHeight());
+public static GrayScaleImage amoebaLowPass(GrayScaleImage img, AdjacencyRelationByAmoebas adj, 
+				int threshold){
 			GrayScaleImage imgLowPassAmoeba = ImageFactory.createGrayScaleImage(img.getDepth(), img.getWidth(), img.getHeight());
-			Double pixelLow = timeInterval/(timeConstant+timeInterval);
-			for(int pixelP=0; pixelP < img.getSize(); pixelP++){ 
-				for(int pixelQ: adj.getAdjacencyPixels(img, threshold, pixelP)){
-					imgLowPassAmoeba.setPixel(pixelP,pixelLow.intValue()*img.getPixel(pixelQ-1)+(1-pixelLow.intValue())*imgIntermediary.getPixel(pixelQ-1));
+			int tam, t=0;
+			List<Integer> arrayPixels;
+			int middle = img.getSize()%2==0 ? img.getSize()/2 : (img.getSize()-1)/2;
+			Iterator<Integer> it = adj.getAdjacencyPixels(img, threshold, middle).iterator();
+			tam=0;
+			while(it.hasNext()){
+				it.next();
+				tam++;
+			}
+			for(int p=0;p<img.getSize();p++){
+				arrayPixels = new ArrayList();
+				for(int q: adj.getAdjacencyPixels(img, threshold, p)){
+						arrayPixels.add(img.getPixel(q)/tam);
 				}
+				int sum=0;
+				for(Integer i:arrayPixels){
+					sum+=i;
+				}
+				imgLowPassAmoeba.setPixel(p, sum);
 			}
 			return imgLowPassAmoeba;
-		}
-}
+		
 ```
 
 Results:
